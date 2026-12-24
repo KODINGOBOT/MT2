@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Webpage</title>
+
+    <style>
+       
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px;
+            width: 100%;
+        }
+
+        .logo {
+            display: inline-block;
+            margin-right: 80px;
+            color: #4569d4;
+        }
+
+        header form {
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        input {
+            padding: 10px;
+            width: 220px;
+            border: 1px solid lightgray;
+            border-radius: 5px;
+        }
+
+        select {
+            padding: 8px;
+            border: none;
+            background-color: white;
+        }
+
+        .nav2 {
+            display: inline-block;
+            margin-left: 30px;
+        }
+
+        .nav2 ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .nav2 li {
+            display: inline;
+            margin: 10px;
+        }
+
+        .nav2 a {
+            text-decoration: none;
+            color: #4569d4;
+        }
+
+        .profile {
+            display: inline-block;
+            background-color: #4569d4;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+        }
+
+        .product {
+            background-color: white;
+            padding: 30px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        .abc li{
+            display:inline-block;
+        }
+
+        .image {
+            display: inline-block;
+            width: 45%;
+            text-align: center;
+            vertical-align: middle;
+            border: 1px solid lightgray;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .image img {
+            width: 90%;
+        }
+
+        .details {
+            display: inline-block;
+            width: 45%;
+            margin-left: 30px;
+            vertical-align: middle;
+        }
+
+        h2 {
+            color: #20294a;
+        }
+
+        p {
+            color: gray;
+            font-size: 15px;
+        }
+
+        .rating {
+            color: white;
+            background-color: #4569d4;
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        .price {
+            color: #20294a;
+            font-size: 28px;
+        }
+
+        button {
+            padding: 12px 20px;
+            background-color: #4569d4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .cart {
+            background-color: #dce4ff;
+            color: #4569d4;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <h1>XYZ</h1>
+        </div>
+
+        <form action="" class="nav">
+
+            <input type="text"
+                   placeholder="&#128269; Search products, brands here">
+
+            <select name="Language">
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Kannad</option>
+                <option>Tamil</option>
+                <option>Bengali</option>
+            </select>
+
+            <select name="money">
+                <option>INR</option>
+                <option>USD</option>
+                <option>RBL</option>
+                <option>YEN</option>
+            </select>
+
+        </form>
+
+        <div class="nav2">
+            <ul>
+                <li><a href="#">♥</a></li>
+                <li><a href="#">🛒</a></li>
+                <li>Hey Naren!</li>
+                <li><div class="profile"></div></li>
+            </ul>
+        </div>
+
+    </header>
+
+    <div class="product">
+
+        <div class="image">
+
+            <img src="laptop.jpg" alt="Laptop">
+
+            <p><ul class="abc"><li>●</li><li>○</li><li>○</li><li>○</li></ul></p>
+
+        </div>
+
+        <div class="details">
+
+            <h2>
+                APPLE 2020 MacBook Pro M1
+                <br>
+                8 GB / 512 GB
+            </h2>
+
+            <p>
+                8 GB RAM, 512 GB SSD,
+                Mac OS Big Sur,
+                13.3 inch Display,
+                Space Grey
+            </p>
+
+            <br>
+
+            <span class="rating">4.5 ★</span>
+            <small>(2.3k)</small>
+
+            <p>(43% off)</p>
+
+            <h2 class="price">
+                $2100
+                <del style="color:gray; font-size:15px;">
+                    $3066
+                </del>
+            </h2>
+
+            <br>
+
+            <button>Buy Now →</button>
+
+            <button class="cart">Add to Cart 🛒</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
